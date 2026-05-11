@@ -1,7 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface LeadWhatsAppProps {
@@ -28,13 +27,12 @@ export function LeadWhatsApp({
     <Button 
       onClick={handleContact}
       className={cn(
-        "font-bold transition-all hover:scale-105 neon-glow-yellow uppercase tracking-tight",
-        variant === "primary" ? "bg-primary text-primary-foreground hover:bg-primary/90" : "",
+        "font-bold transition-all hover:scale-105 neon-glow-green uppercase tracking-tight text-white py-6 md:py-7 px-8 md:px-12 text-lg md:text-xl",
+        "bg-[hsl(var(--success-green))] hover:bg-[hsl(var(--success-green)/0.9)] border-none shadow-lg",
         className
       )}
       size="lg"
     >
-      <MessageCircle className="mr-2 h-5 w-5" />
       {label}
     </Button>
   );
