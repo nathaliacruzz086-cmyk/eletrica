@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-electrician",
+      "description": "Professional electrician cartoon character with tools and electric sparks",
+      "imageUrl": "https://picsum.photos/seed/volt-hero/1200/800",
+      "imageHint": "cartoon electrician"
+    },
+    {
+      "id": "content-roadmap-bg",
+      "description": "Abstract electrical schematic with blue and yellow neon lines",
+      "imageUrl": "https://picsum.photos/seed/volt-roadmap/800/600",
+      "imageHint": "electrical circuit"
+    },
+    {
+      "id": "technical-material",
+      "description": "Close up of electrical components and cables",
+      "imageUrl": "https://picsum.photos/seed/volt-tech/600/400",
+      "imageHint": "electrical tools"
+    }
+  ]
+}
