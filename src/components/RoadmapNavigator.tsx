@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
@@ -7,31 +6,31 @@ import { Zap, ShieldCheck, Ruler, Lightbulb } from "lucide-react";
 
 const steps = [
   {
-    title: "NBR 5410 Fundamentals",
-    description: "A bíblia das instalações elétricas de baixa tensão. Aprenda os conceitos fundamentais.",
+    title: "Fundamentos Técnicos",
+    description: "Entenda a física e as normas essenciais sem complicações acadêmicas.",
     icon: ShieldCheck,
-    tag: "OBRIGATÓRIO",
+    tag: "PASSO 1",
     color: "text-secondary"
   },
   {
-    title: "Grounding Techniques",
-    description: "Sistemas de aterramento e proteção contra surtos (DPS). Segurança em primeiro lugar.",
-    icon: Zap,
-    tag: "AVANÇADO",
+    title: "NBR 5410 na Prática",
+    description: "Aprenda a aplicar a norma em projetos reais e evite erros comuns.",
+    icon: Ruler,
+    tag: "NORMATIVA",
     color: "text-primary"
   },
   {
-    title: "Circuit Dimensioning",
-    description: "Cálculos precisos de seção de condutores e proteção térmica de acordo com a norma.",
-    icon: Ruler,
-    tag: "TÉCNICO",
+    title: "Dimensionamento Real",
+    description: "Cálculos de carga e proteção explicados de forma visual e direta.",
+    icon: Zap,
+    tag: "AVANÇADO",
     color: "text-accent"
   },
   {
-    title: "Smart Lighting Design",
-    description: "Integração de sistemas de iluminação LED e automação residencial moderna.",
+    title: "Automação e Projetos",
+    description: "Do zero aos diagramas unifilares e introdução à automação moderna.",
     icon: Lightbulb,
-    tag: "ESTÉTICO",
+    tag: "MERCADO",
     color: "text-white"
   }
 ];
@@ -48,7 +47,7 @@ export function RoadmapNavigator() {
             <Badge variant="outline" className="mb-2 border-primary/50 text-primary text-[10px]">
               {step.tag}
             </Badge>
-            <CardTitle className="font-headline text-xl leading-tight group-hover:text-primary transition-colors">
+            <CardTitle className="font-headline text-xl leading-tight group-hover:text-primary transition-colors uppercase">
               {step.title}
             </CardTitle>
           </CardHeader>

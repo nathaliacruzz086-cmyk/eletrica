@@ -1,10 +1,9 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'VoltMaster - Master the Electric Grid',
-  description: 'Advanced electrical training and NBR 5410 technical roadmap.',
+  title: 'Jornada Elétrica - Domine a Elétrica sem Faculdade',
+  description: 'Aprenda com projetos prontos, aulas passo a passo e materiais práticos para evoluir na elétrica de forma simples.',
 };
 
 export default function RootLayout({

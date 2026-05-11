@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { LeadWhatsApp } from "@/components/LeadWhatsApp";
-import { AIPathPersonalizer } from "@/components/AIPathPersonalizer";
+import { MaterialOffer } from "@/components/MaterialOffer";
 import { RoadmapNavigator } from "@/components/RoadmapNavigator";
 import { SmartFAQ } from "@/components/SmartFAQ";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -9,10 +9,6 @@ import { Shield, Zap, Tool, Award, ArrowRight } from "lucide-react";
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === "hero-electrician") || PlaceHolderImages[0];
   const roadmapBg = PlaceHolderImages.find(img => img.id === "content-roadmap-bg") || PlaceHolderImages[1];
-
-  if (!heroImage || !roadmapBg) {
-    return <div className="min-h-screen bg-background flex items-center justify-center">Loading...</div>;
-  }
 
   return (
     <div className="relative min-h-screen bg-background overflow-x-hidden">
@@ -29,15 +25,15 @@ export default function Home() {
             <div className="bg-primary p-1.5 rounded-lg neon-glow-yellow">
               <Zap className="h-6 w-6 text-primary-foreground" />
             </div>
-            <span className="font-headline text-2xl font-bold tracking-tighter">
-              VOLT<span className="text-primary text-glow-yellow">MASTER</span>
+            <span className="font-headline text-2xl font-bold tracking-tighter uppercase">
+              JORNADA <span className="text-primary text-glow-yellow">ELÉTRICA</span>
             </span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium">
-            <a href="#roadmap" className="hover:text-primary transition-colors">Conteúdo</a>
-            <a href="#diagnostico" className="hover:text-primary transition-colors">Diagnóstico AI</a>
+            <a href="#conteudo" className="hover:text-primary transition-colors">Conteúdo</a>
+            <a href="#oferta" className="hover:text-primary transition-colors">O que você recebe</a>
             <a href="#faq" className="hover:text-primary transition-colors">FAQ</a>
-            <LeadWhatsApp variant="primary" />
+            <LeadWhatsApp variant="primary" label="FALAR COM A EQUIPE" className="h-9 px-4 text-xs" />
           </div>
         </div>
       </header>
@@ -57,32 +53,37 @@ export default function Home() {
                 </div>
                 
                 <h1 className="text-5xl lg:text-7xl font-headline font-bold leading-[1.1] tracking-tight">
-                  Domine a Elétrica com a <span className="text-primary text-glow-yellow">NBR 5410</span> em Nível de Mestre.
+                  Domine a <span className="text-primary text-glow-yellow">elétrica</span> sem depender de faculdade
                 </h1>
                 
                 <p className="text-xl text-white/70 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                  Torne-se o eletricista mais requisitado da sua região com o treinamento técnico de elite VoltMaster. Do básico à alta potência.
+                  Aprenda com projetos prontos, aulas passo a passo e materiais práticos para evoluir na elétrica, automação e instalações de forma simples e direta.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-                  <LeadWhatsApp message="Olá! Quero dominar a NBR 5410 com o VoltMaster." />
-                  <a href="#roadmap" className="flex items-center gap-2 text-white/80 hover:text-white transition-colors">
-                    Ver Plano de Ensino <ArrowRight className="h-4 w-4" />
-                  </a>
+                  <LeadWhatsApp 
+                    label="QUERO ACESSAR O MATERIAL" 
+                    message="Olá! Quero acessar o material da Jornada Elétrica e dominar a elétrica na prática."
+                  />
+                  <LeadWhatsApp 
+                    variant="outline" 
+                    label="FALAR COM A EQUIPE"
+                    className="border-white/20 text-white hover:bg-white/10"
+                  />
                 </div>
 
                 <div className="grid grid-cols-3 gap-8 pt-8 border-t border-secondary/10 max-w-md mx-auto lg:mx-0">
                   <div className="text-center lg:text-left">
-                    <div className="text-2xl font-headline font-bold text-primary">5k+</div>
-                    <div className="text-xs text-white/50">Alunos Ativos</div>
+                    <div className="text-2xl font-headline font-bold text-primary">Prático</div>
+                    <div className="text-xs text-white/50">Direto ao ponto</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-2xl font-headline font-bold text-primary">120+</div>
-                    <div className="text-xs text-white/50">Módulos Técnicos</div>
+                    <div className="text-2xl font-headline font-bold text-primary">Passo a passo</div>
+                    <div className="text-xs text-white/50">Aulas explicadas</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-2xl font-headline font-bold text-primary">4.9/5</div>
-                    <div className="text-xs text-white/50">Avaliação</div>
+                    <div className="text-2xl font-headline font-bold text-primary">Certificado</div>
+                    <div className="text-xs text-white/50">Com seu nome</div>
                   </div>
                 </div>
               </div>
@@ -104,7 +105,7 @@ export default function Home() {
                       <Award className="h-6 w-6 text-primary-foreground" />
                     </div>
                     <div>
-                      <p className="text-sm font-bold text-white">Certificado Oficial</p>
+                      <p className="text-sm font-bold text-white uppercase">Certificado Oficial</p>
                       <p className="text-[10px] text-white/60">Válido em todo território nacional</p>
                     </div>
                   </div>
@@ -115,7 +116,7 @@ export default function Home() {
         </section>
 
         {/* Roadmap Navigator Section */}
-        <section id="roadmap" className="py-24 bg-card/30 relative">
+        <section id="conteudo" className="py-24 bg-card/30 relative">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
               <h2 className="text-4xl lg:text-5xl font-headline font-bold">
@@ -129,39 +130,39 @@ export default function Home() {
           </div>
         </section>
 
-        {/* AI Diagnostic Section */}
-        <section id="diagnostico" className="py-24 relative overflow-hidden">
+        {/* Material Offer Section */}
+        <section id="oferta" className="py-24 relative overflow-hidden">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl aspect-square bg-secondary/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="container mx-auto px-4 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
                 <div className="space-y-4">
                   <h2 className="text-4xl lg:text-5xl font-headline font-bold leading-tight">
-                    Um Plano de Estudos <span className="text-primary">Exclusivo</span> para Você.
+                    O material que <span className="text-primary">acelera</span> sua evolução.
                   </h2>
-                  <p className="text-lg text-white/70">
-                    Nossa inteligência artificial analisa seu nível de experiência atual e sugere exatamente por onde começar para otimizar seu tempo.
+                  <p className="text-lg text-white/70 leading-relaxed">
+                    Nossa equipe preparou um pacote completo de ferramentas, aulas e projetos para você sair do básico e atingir o nível profissional sem perder tempo com teorias vazias.
                   </p>
                 </div>
                 
                 <ul className="space-y-6">
                   {[
-                    "Análise baseada na sua experiência real.",
-                    "Sugestões diretas de capítulos da NBR 5410.",
-                    "Foco nos seus principais desafios técnicos.",
-                    "Totalmente gratuito para visitantes."
+                    "Projetos elétricos reais para você copiar e adaptar.",
+                    "Aulas em vídeo com explicações passo a passo.",
+                    "Suporte direto via WhatsApp com nossa equipe.",
+                    "Acesso vitalício aos materiais e atualizações."
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-center gap-3">
                       <div className="h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30">
                         <Zap className="h-3 w-3 text-primary" />
                       </div>
-                      <span className="text-white/90">{item}</span>
+                      <span className="text-white/90 font-medium">{item}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <AIPathPersonalizer />
+              <MaterialOffer />
             </div>
           </div>
         </section>
@@ -171,7 +172,7 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center max-w-2xl mx-auto mb-16">
               <h2 className="text-4xl font-headline font-bold mb-4">Dúvidas Frequentes</h2>
-              <p className="text-white/60">Tudo o que você precisa saber antes de se tornar um VoltMaster.</p>
+              <p className="text-white/60">Tudo o que você precisa saber sobre a Jornada Elétrica.</p>
             </div>
             <SmartFAQ />
           </div>
@@ -194,10 +195,10 @@ export default function Home() {
                   Pronto para <span className="bg-primary px-2 text-primary-foreground neon-glow-yellow">elevar o nível</span> do seu trabalho?
                 </h2>
                 <p className="text-secondary-foreground/80 text-xl font-medium">
-                  Junte-se à elite da elétrica e pare de ter medo de orçamentos complexos ou normas técnicas.
+                  Junte-se à nossa equipe e domine a elétrica de uma vez por todas com material 100% prático.
                 </p>
                 <div className="pt-4">
-                  <LeadWhatsApp variant="primary" message="Quero garantir minha vaga no VoltMaster hoje!" />
+                  <LeadWhatsApp label="QUERO GARANTIR MEU ACESSO HOJE" message="Olá! Quero garantir meu acesso ao material da Jornada Elétrica hoje!" />
                 </div>
               </div>
             </div>
@@ -210,11 +211,11 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-6">
             <Zap className="h-6 w-6 text-primary" />
-            <span className="font-headline text-xl font-bold tracking-tighter">VOLTMASTER</span>
+            <span className="font-headline text-xl font-bold tracking-tighter uppercase">JORNADA ELÉTRICA</span>
           </div>
           <p className="text-white/40 text-sm mb-8">
-            © 2024 VoltMaster LP. Todos os direitos reservados. 
-            Treinamento técnico especializado em NBR 5410.
+            © 2024 Jornada Elétrica. Todos os direitos reservados. 
+            Material técnico especializado para profissionais e estudantes.
           </p>
           <div className="flex justify-center gap-6">
             <a href="#" className="text-white/60 hover:text-primary transition-colors">Privacidade</a>
@@ -227,7 +228,7 @@ export default function Home() {
       {/* Responsive Sticky CTA */}
       <div className="fixed bottom-0 left-0 w-full p-4 z-[100] md:hidden">
         <div className="bg-primary p-1 rounded-xl shadow-2xl neon-glow-yellow energy-pulse">
-          <LeadWhatsApp variant="primary" />
+          <LeadWhatsApp label="QUERO RECEBER NO WHATSAPP" className="w-full" />
         </div>
       </div>
     </div>
