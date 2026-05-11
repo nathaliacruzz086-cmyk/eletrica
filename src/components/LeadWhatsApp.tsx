@@ -11,8 +11,8 @@ interface LeadWhatsAppProps {
 }
 
 export function LeadWhatsApp({ 
-  message = "Olá! Gostaria de saber mais sobre o material da Jornada Elétrica.",
-  label = "FALAR COM A EQUIPE",
+  message = "Olá! Quero receber o material técnico da Jornada Elétrica primeiro e pagar depois conforme anunciado.",
+  label = "QUERO RECEBER O MATERIAL",
   variant = "primary",
   className
 }: LeadWhatsAppProps) {

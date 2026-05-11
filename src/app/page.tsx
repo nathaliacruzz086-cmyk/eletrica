@@ -3,8 +3,9 @@ import { LeadWhatsApp } from "@/components/LeadWhatsApp";
 import { MaterialOffer } from "@/components/MaterialOffer";
 import { RoadmapNavigator } from "@/components/RoadmapNavigator";
 import { SmartFAQ } from "@/components/SmartFAQ";
+import { HowItWorks } from "@/components/HowItWorks";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Zap, Award } from "lucide-react";
+import { Zap, Award, ShieldCheck } from "lucide-react";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === "hero-electrician") || PlaceHolderImages[0];
@@ -30,9 +31,9 @@ export default function Home() {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium">
+            <a href="#como-funciona" className="hover:text-primary transition-colors">Como funciona</a>
             <a href="#conteudo" className="hover:text-primary transition-colors">Conteúdo</a>
-            <a href="#oferta" className="hover:text-primary transition-colors">O que você recebe</a>
-            <a href="#faq" className="hover:text-primary transition-colors">FAQ</a>
+            <a href="#oferta" className="hover:text-primary transition-colors">Garantia Técnica</a>
             <LeadWhatsApp label="FALAR COM A EQUIPE" className="h-10 px-6 text-sm py-0" />
           </div>
         </div>
@@ -45,11 +46,8 @@ export default function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div className="relative z-10 text-center lg:text-left space-y-6 md:space-y-8">
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20 mx-auto lg:mx-0">
-                  <span className="relative flex h-3 w-3">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
-                  </span>
-                  <span className="text-[10px] md:text-xs font-bold text-accent uppercase tracking-widest">Inscrições Abertas 2024</span>
+                  <ShieldCheck className="h-4 w-4 text-accent" />
+                  <span className="text-[10px] md:text-xs font-bold text-accent uppercase tracking-widest">Receba Primeiro, Pague Depois</span>
                 </div>
                 
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-bold leading-tight md:leading-[1.1] tracking-tight">
@@ -57,30 +55,30 @@ export default function Home() {
                 </h1>
                 
                 <p className="text-lg md:text-xl text-white/70 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                  Aprenda com projetos prontos, aulas passo a passo e materiais práticos para evoluir na elétrica, automação e instalações de forma simples e direta.
+                  Receba projetos, aulas passo a passo, certificado e materiais práticos. Nossa equipe envia tudo pelo WhatsApp e você só paga depois que receber o material.
                 </p>
 
                 <div className="flex flex-col items-center lg:items-start gap-4 justify-center">
                   <LeadWhatsApp 
-                    label="QUERO ACESSAR O MATERIAL" 
-                    message="Olá! Quero acessar o material da Jornada Elétrica agora e dominar a elétrica na prática."
+                    label="QUERO RECEBER O MATERIAL" 
+                    message="Olá! Quero receber o material da Jornada Elétrica primeiro e conferir o conteúdo conforme a oferta."
                     className="w-full md:w-auto energy-pulse"
                   />
-                  <p className="text-xs text-white/40 font-medium">Acesso imediato e vitalício ao conteúdo.</p>
+                  <p className="text-xs text-white/40 font-bold uppercase tracking-widest">Pagamento somente após o envio do material.</p>
                 </div>
 
                 <div className="grid grid-cols-3 gap-4 md:gap-8 pt-8 border-t border-secondary/10 max-w-md mx-auto lg:mx-0">
                   <div className="text-center lg:text-left">
-                    <div className="text-xl md:text-2xl font-headline font-bold text-primary">Prático</div>
-                    <div className="text-[10px] md:text-xs text-white/50">Direto ao ponto</div>
+                    <div className="text-xl md:text-2xl font-headline font-bold text-primary italic">X1</div>
+                    <div className="text-[10px] md:text-xs text-white/50">Direto no Whats</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-xl md:text-2xl font-headline font-bold text-primary">Aulas</div>
-                    <div className="text-[10px] md:text-xs text-white/50">Explicadas</div>
+                    <div className="text-xl md:text-2xl font-headline font-bold text-primary">Recebe</div>
+                    <div className="text-[10px] md:text-xs text-white/50">Primeiro</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-xl md:text-2xl font-headline font-bold text-primary">Oficial</div>
-                    <div className="text-[10px] md:text-xs text-white/50">Certificado</div>
+                    <div className="text-xl md:text-2xl font-headline font-bold text-primary">Paga</div>
+                    <div className="text-[10px] md:text-xs text-white/50">Depois</div>
                   </div>
                 </div>
               </div>
@@ -102,13 +100,24 @@ export default function Home() {
                       <Award className="h-5 w-5 md:h-6 md:w-6 text-primary-foreground" />
                     </div>
                     <div>
-                      <p className="text-xs md:text-sm font-bold text-white uppercase leading-none mb-1">Certificado Oficial</p>
-                      <p className="text-[10px] text-white/60">Válido nacionalmente</p>
+                      <p className="text-xs md:text-sm font-bold text-white uppercase leading-none mb-1">Satisfação Técnica</p>
+                      <p className="text-[10px] text-white/60">Conferência antes da cobrança</p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* How it Works Section */}
+        <section id="como-funciona" className="py-20 md:py-24 bg-card/10">
+          <div className="container mx-auto px-4">
+            <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16 space-y-4">
+              <h2 className="text-3xl md:text-5xl font-headline font-bold">Como funciona?</h2>
+              <p className="text-white/60">Transparência total: você recebe o conteúdo completo antes de qualquer transação.</p>
+            </div>
+            <HowItWorks />
           </div>
         </section>
 
@@ -120,7 +129,7 @@ export default function Home() {
                 Caminho da <span className="text-primary">Excelência Técnica</span>
               </h2>
               <p className="text-sm md:text-base text-white/60">
-                Uma jornada estruturada para você não apenas seguir regras, mas entender a física e as normas por trás de cada instalação.
+                Uma jornada estruturada enviada diretamente no seu WhatsApp para consulta imediata.
               </p>
             </div>
             <RoadmapNavigator />
@@ -140,7 +149,7 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
               <h2 className="text-3xl md:text-4xl font-headline font-bold mb-4">Dúvidas Frequentes</h2>
-              <p className="text-white/60">Tudo o que você precisa saber sobre a Jornada Elétrica.</p>
+              <p className="text-white/60">Segurança, recebimento e pagamento.</p>
             </div>
             <SmartFAQ />
           </div>
@@ -160,13 +169,13 @@ export default function Home() {
               </div>
               <div className="relative z-10 text-center space-y-6 md:space-y-8 max-w-2xl mx-auto">
                 <h2 className="text-3xl md:text-6xl font-headline font-bold text-secondary-foreground leading-tight">
-                  Pronto para <span className="bg-primary px-2 text-primary-foreground neon-glow-yellow">elevar o nível</span> do seu trabalho?
+                  Receba <span className="bg-primary px-2 text-primary-foreground neon-glow-yellow">agora mesmo</span> e pague depois
                 </h2>
                 <p className="text-secondary-foreground/80 text-lg md:text-xl font-medium">
-                  Junte-se à nossa equipe e domine a elétrica de uma vez por todas com material 100% prático.
+                  Chame nossa equipe, confira o material e comece seus estudos hoje sem pagamento antecipado.
                 </p>
                 <div className="pt-4">
-                  <LeadWhatsApp label="QUERO GARANTIR MEU ACESSO" className="w-full md:w-auto" />
+                  <LeadWhatsApp label="RECEBER PRIMEIRO E PAGAR DEPOIS" className="w-full md:w-auto" />
                 </div>
               </div>
             </div>
@@ -183,7 +192,7 @@ export default function Home() {
           </div>
           <p className="text-white/40 text-sm mb-8">
             © 2024 Jornada Elétrica. Todos os direitos reservados. 
-            Material técnico especializado para profissionais e estudantes.
+            Envio técnico via WhatsApp. Pagamento pós-entrega do conteúdo.
           </p>
           <div className="flex flex-wrap justify-center gap-4 md:gap-8 text-sm">
             <a href="#" className="text-white/60 hover:text-primary transition-colors">Privacidade</a>

@@ -35,13 +35,13 @@ export function MaterialOffer() {
       <CardHeader className="text-center md:text-left space-y-4 pt-8 md:pt-12 px-6 md:px-10">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 w-fit mx-auto md:mx-0">
           <Zap className="h-4 w-4 text-primary" />
-          <span className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest">Acesso Vitalício</span>
+          <span className="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest">Acesso X1 - Receba Antes</span>
         </div>
         <CardTitle className="text-3xl md:text-5xl font-headline font-bold text-white leading-tight">
-          Tudo o que você recebe
+          Você recebe tudo isso antes de pagar
         </CardTitle>
         <CardDescription className="text-white/70 text-base md:text-lg max-w-2xl">
-          Conteúdo prático, explicado passo a passo, para quem quer aprender elétrica com mais clareza e aplicar no dia a dia.
+          Nossa equipe envia o material completo pelo WhatsApp. Depois que tudo for enviado e você conferir, você realiza o pagamento.
         </CardDescription>
       </CardHeader>
 
@@ -50,7 +50,7 @@ export function MaterialOffer() {
           {/* Main Content Group */}
           <div className="space-y-6">
             <h3 className="text-xl md:text-2xl font-bold text-secondary flex items-center gap-2">
-              <Zap className="h-5 w-5" /> Conteúdo Principal
+              <CheckCircle2 className="h-5 w-5 text-[hsl(var(--success-green))]" /> Conteúdo Principal
             </h3>
             <div className="grid grid-cols-1 gap-4">
               {mainContent.map((item, idx) => (
@@ -84,12 +84,12 @@ export function MaterialOffer() {
                 ))}
               </div>
               
-              <div className="mt-10 pt-6 border-t border-secondary/20">
-                <p className="text-xs text-white/50 uppercase tracking-widest font-bold mb-4 text-center md:text-left">Início imediato após o contato</p>
+              <div className="mt-10 pt-6 border-t border-secondary/20 text-center md:text-left">
+                <p className="text-xs text-white/50 uppercase tracking-widest font-bold mb-4">Sem pagamento antecipado</p>
                 <LeadWhatsApp 
-                  label="RECEBER NO WHATSAPP" 
+                  label="RECEBER O MATERIAL AGORA" 
                   className="w-full text-lg py-7"
-                  message="Olá! Quero receber o material completo da Jornada Elétrica agora."
+                  message="Olá! Quero receber o material técnico da Jornada Elétrica conforme anunciado: recebo primeiro e pago depois."
                 />
               </div>
             </div>

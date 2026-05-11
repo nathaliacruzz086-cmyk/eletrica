@@ -7,12 +7,20 @@ import {
 
 const faqs = [
   {
-    q: "O material substitui a faculdade?",
-    a: "O foco da Jornada Elétrica é a prática de mercado. Entregamos o que você realmente usa no dia a dia de obras e projetos, removendo a burocracia acadêmica desnecessária."
+    q: "Preciso pagar antes de receber?",
+    a: "Não. Nossa equipe envia o material pelo WhatsApp primeiro. Você só realiza o pagamento depois que receber tudo e conferir o conteúdo."
   },
   {
-    q: "Como recebo o acesso?",
-    a: "Após clicar no botão e falar com nossa equipe, você recebe as instruções de acesso imediato aos arquivos e aulas na nossa plataforma."
+    q: "Como recebo o material?",
+    a: "Depois de clicar no botão, você será direcionado para o WhatsApp da equipe. Um especialista irá te atender e enviar todos os arquivos, aulas e bônus por lá."
+  },
+  {
+    q: "O pagamento é feito quando?",
+    a: "O pagamento é realizado somente após o envio completo do material pela nossa equipe técnica no seu WhatsApp."
+  },
+  {
+    q: "O material substitui a faculdade?",
+    a: "O foco da Jornada Elétrica é a prática de mercado. Entregamos o que você realmente usa no dia a dia de obras e projetos, removendo a burocracia acadêmica desnecessária."
   },
   {
     q: "Vou receber certificado?",
