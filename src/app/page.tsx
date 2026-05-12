@@ -8,7 +8,6 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Zap, Award, ShieldCheck } from "lucide-react";
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-electrician") || PlaceHolderImages[0];
   const roadmapBg = PlaceHolderImages.find(img => img.id === "content-roadmap-bg") || PlaceHolderImages[1];
 
   return (
@@ -85,25 +84,14 @@ export default function Home() {
 
               <div className="relative group mt-8 lg:mt-0">
                 <div className="absolute inset-0 bg-secondary/30 blur-[100px] rounded-full group-hover:bg-primary/20 transition-all duration-700" />
-                <div className="relative rounded-2xl md:rounded-3xl border-2 border-secondary/30 overflow-hidden neon-glow-blue md:rotate-2 group-hover:rotate-0 transition-transform duration-500">
-                  <Image 
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    width={1200}
-                    height={800}
-                    className="w-full h-auto object-cover"
-                    data-ai-hint={heroImage.imageHint}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
-                  <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6 p-3 md:p-4 rounded-xl bg-card/90 border border-primary/30 backdrop-blur-sm flex items-center gap-3 md:gap-4">
-                    <div className="h-10 w-10 md:h-12 md:w-12 rounded-full bg-primary flex items-center justify-center neon-glow-yellow shrink-0">
-                      <Award className="h-5 w-5 md:h-6 md:w-6 text-primary-foreground" />
-                    </div>
-                    <div>
-                      <p className="text-xs md:text-sm font-bold text-white uppercase leading-none mb-1">Satisfação Técnica</p>
-                      <p className="text-[10px] text-white/60">Conferência antes da cobrança</p>
-                    </div>
-                  </div>
+                <div className="relative rounded-2xl md:rounded-3xl border-2 border-secondary/30 overflow-hidden neon-glow-blue md:rotate-2 group-hover:rotate-0 transition-transform duration-500 aspect-video bg-black">
+                  <iframe 
+                    src="https://fast.wistia.net/embed/iframe/e2n4uvatul?videoFoam=true" 
+                    title="Jornada Elétrica - Apresentação" 
+                    allow="autoplay; fullscreen" 
+                    allowFullScreen 
+                    className="absolute top-0 left-0 w-full h-full border-none"
+                  ></iframe>
                 </div>
               </div>
             </div>
