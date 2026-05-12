@@ -16,7 +16,7 @@ export function LeadWhatsApp({
   variant = "primary",
   className
 }: LeadWhatsAppProps) {
-  const WHATSAPP_NUMBER = "5511999999999"; // Placeholder
+  const WHATSAPP_NUMBER = "5532987166434";
   
   const handleContact = () => {
     const encoded = encodeURIComponent(message);
