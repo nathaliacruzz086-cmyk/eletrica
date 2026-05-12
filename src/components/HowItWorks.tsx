@@ -13,7 +13,7 @@ const steps = [
   {
     id: 2,
     title: "2. Receba o material",
-    description: "Nossa equipe envia todos os arquivos, aulas e bônus direto no seu chat.",
+    description: "Nossa equipe envia todos os arquivos, aulas, aplicativos e bônus direto no seu whatsapp",
     icon: Send,
   },
   {
