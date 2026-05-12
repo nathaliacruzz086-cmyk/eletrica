@@ -82,9 +82,9 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="relative group mt-8 lg:mt-0">
+              <div className="relative group mt-8 lg:mt-0 max-w-sm mx-auto w-full">
                 <div className="absolute inset-0 bg-secondary/30 blur-[100px] rounded-full group-hover:bg-primary/20 transition-all duration-700" />
-                <div className="relative rounded-2xl md:rounded-3xl border-2 border-secondary/30 overflow-hidden neon-glow-blue md:rotate-2 group-hover:rotate-0 transition-transform duration-500 aspect-video bg-black">
+                <div className="relative rounded-2xl md:rounded-3xl border-2 border-secondary/30 overflow-hidden neon-glow-blue md:rotate-2 group-hover:rotate-0 transition-transform duration-500 aspect-[9/16] bg-black">
                   <iframe 
                     src="https://fast.wistia.net/embed/iframe/e2n4uvatul?videoFoam=true" 
                     title="Jornada Elétrica - Apresentação" 
